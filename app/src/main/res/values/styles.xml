@@ -1,0 +1,8 @@
+<resources>
+  <color name="deep">#06302A</color>
+  <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/deep</item>
+    <item name="android:colorAccent">#F4C542</item>
+  </style>
+  <string name="access_info">Menampilkan ayat saat layar dibuka. Tidak membaca isi layar.</string>
+</resources>
