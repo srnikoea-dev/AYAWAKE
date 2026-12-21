@@ -9,7 +9,8 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.7" }
+      - run: rm -rf extra app/src/main/java/id/ayat
       - run: python3 tools/fetch_data.py
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: AyaGo-apk, path: app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: AyaGo-v4-apk, path: app/build/outputs/apk/debug/app-debug.apk }
